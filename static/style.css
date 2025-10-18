@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f3ef;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 450px;
+  background: #fff;
+  padding: 20px;
+  margin: 50px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #5a3825;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #5a3825;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #7b4a33;
+}
+
+#result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  display: none;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.result-pass {
+  background: #e6f7e6;
+  border: 2px solid #3cb043;
+  color: #2b6a2b;
+}
+
+.result-fail {
+  background: #ffe6e6;
+  border: 2px solid #cc3333;
+  color: #a31d1d;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
